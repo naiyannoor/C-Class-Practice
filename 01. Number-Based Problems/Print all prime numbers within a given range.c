@@ -1,3 +1,5 @@
+//Print all prime numbers within a given range.
+
 #include <stdio.h>
 
 int is_prime(int n) {
