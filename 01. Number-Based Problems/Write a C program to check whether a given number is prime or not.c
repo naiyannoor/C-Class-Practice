@@ -1,3 +1,5 @@
+//Write a C program to check whether a given number is prime or not.
+
 #include <stdio.h>
 
 int is_prime(int n) {
